@@ -1,0 +1,26 @@
+{
+  "name": "Podcasteca",
+  "short_name": "Podcasteca",
+  "description": "Busca podcasts en iTunes, Podcast Index, Fyyd y gpodder.net, guarda tu biblioteca y escúchalos con capítulos, transcripciones y modo coche.",
+  "lang": "es",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F3F6F9",
+  "theme_color": "#F3F6F9",
+  "categories": ["entertainment", "news", "music"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Buscar podcasts", "url": "./#/buscar", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Novedades", "url": "./#/biblioteca/novedades", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Mi biblioteca", "url": "./#/biblioteca", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Favoritos", "url": "./#/favoritos", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+  ]
+}
